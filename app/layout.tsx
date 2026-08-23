@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./part-art.css";
 
 export const metadata: Metadata = {
   title: "挖掘机，出发！｜宝宝的工程车乐园",
